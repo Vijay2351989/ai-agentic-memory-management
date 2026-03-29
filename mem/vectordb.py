@@ -7,8 +7,12 @@ from qdrant_client.grpc import Points, ScoredPoint
 from qdrant_client.models import Distance, Filter, VectorParams, models
 import asyncio
 import numpy as np
+import os
 
-client = AsyncQdrantClient(url="http://localhost:6333")
+client = AsyncQdrantClient(
+    url=os.environ["QDRANT_URL"],
+    api_key=os.environ["QDRANT_API_KEY"],
+)
 COLLECTION_NAME = "memories"
 
 

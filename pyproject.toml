@@ -1,5 +1,5 @@
 [project]
-name = "mem"
+name = "ai-agentic-memory-management"
 version = "0.1.0"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -9,6 +9,7 @@ dependencies = [
     "mem0ai>=0.1.118",
     "openai>=1.109.1",
     "qdrant-client>=1.15.1",
+    "redis>=7.4.0",
 ]
 
 [tool.setuptools]

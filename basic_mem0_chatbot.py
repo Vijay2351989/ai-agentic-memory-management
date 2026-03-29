@@ -1,5 +1,10 @@
 import openai
 from mem0 import MemoryClient
+from dotenv import load_dotenv
+load_dotenv(override=True)
+import os
+print(os.environ.get("OPENAI_API_KEY", "NOT SET"))
+print(os.environ.get("MEM0_API_KEY", "NOT SET"))
 
 """
 Get a Mem0 API key here: https://mem0.dev/api-keys-avb

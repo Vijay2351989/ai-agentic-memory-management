@@ -1,4 +1,7 @@
 import asyncio
+from dotenv import load_dotenv
+load_dotenv(override=True)
+
 from mem.response_generator import run_chat
 import sys
 
